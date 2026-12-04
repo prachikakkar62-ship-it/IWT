@@ -1,0 +1,79 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>News Portal</title> 
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">      
+<style> 
+         body {             font-family: Arial;             margin: 0;             background-color: #f2f2f2; 
+        } 
+ header {             background-color: navy;             color: white;             text-align: center;             padding: 2vh; 
+        } 
+nav {             background-color: black;             padding: 1em;             text-align: center; 
+        } 
+nav a { 
+            color: white;             text-decoration: none;             margin: 1em; 
+        } 
+        .container {             display: flex;             gap: 2%;             padding: 2%; 
+        } 
+ .news {             background-color: white;             padding: 2%;             width: 70%;             border-radius: 8px; 
+        } 
+.sidebar {             background-color: lightblue;             padding: 2%;             width: 30%;             border-radius: 8px; 
+        } 
+ 
+        /* Tablet */ 
+        @media (max-width: 768px) { 
+            .container {                 flex-direction: column; 
+            } 
+.news, .sidebar {                 width: 96%;             } 
+ nav a {                 margin: 0.4em; 
+            } 
+        } 
+  /* Mobile */ 
+        @media (max-width: 480px) {             header {                 font-size: 4vw; 
+            }              nav a {                 display: block;                 margin: 10px; 
+            } 
+ 
+            .container {                 padding: 3%; 
+            } 
+ 
+            .news, .sidebar {                 width: 94%; 
+            } 
+        } 
+    </style> 
+</head> 
+ 
+<body> 
+<header> 
+        <h1>Daily News Portal</h1> 
+        <p>Your Daily News, Anytime!</p> 
+    </header> 
+ <nav> 
+        <a href="#">Home</a> 
+        <a href="#">Sports</a> 
+        <a href="#">Technology</a> 
+        <a href="#">World</a> 
+   </nav> 
+ 
+    <div class="container"> 
+ 
+        <div class="news"> 
+            <h2>Latest News</h2> 
+            <h3>Technology Is Changing the World</h3>             <p>New technologies are making our lives easier             and connecting people around the world.</p> 
+ 
+            <h3>Sports Update</h3> 
+            <p>Teams are preparing for upcoming tournaments.</p>         </div> 
+ 
+        <div class="sidebar"> 
+            <h2>Trending News</h2> 
+            <p>1. Latest Technology</p> 
+            <p>2. Sports Updates</p> 
+            <p>3. World News</p> 
+        </div> 
+ 
+    </div> 
+ 
+</body> 
+</html> 
+ 
+ 
